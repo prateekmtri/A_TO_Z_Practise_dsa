@@ -1,12 +1,18 @@
-arr = list(map(int, input("Enter the value : ").split()))
+arr = list(map(int , input("Enter the value : ").split()))
 n = len(arr)
 
-list_dict = {}
+hash_map = {}
+
 for i in arr:
-    if i in list_dict:
-        list_dict[i] +=1
+    if i in hash_map:
+        hash_map[i] +=1
     else:
-        list_dict[i] = 1 
-for key , value in list_dict.items():
+        hash_map[i] = 1
+
+for key , value in hash_map.items():
     if value > n/2:
-        print(key)          
+        print(key)
+else:
+    print("No value is more than n/2")        
+        
+                        
